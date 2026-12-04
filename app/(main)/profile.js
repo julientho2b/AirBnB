@@ -160,6 +160,12 @@ export default function ProfileScreen() {
 
   return (
     <SafeAreaView style={styles.safeArea}>
+      <View style={styles.header}>
+        <Image
+          source={require("../../assets/logo.png")}
+          style={{ width: 50, height: 50 }}
+        />
+      </View>
       {isLoading ? (
         <ActivityIndicator size="large" />
       ) : (
@@ -229,6 +235,16 @@ export default function ProfileScreen() {
 }
 
 const styles = StyleSheet.create({
+  header: {
+    height: 70,
+    justifyContent: "center",
+    alignItems: "center",
+    marginHorizontal: 10,
+    marginBottom: 10,
+    borderBottomWidth: 1,
+    borderBottomColor: "#E4E4E4",
+    width: "100%",
+  },
   safeArea: { flex: 1, backgroundColor: "white" },
   screen: { flex: 1, backgroundColor: "white" },
   content: { alignItems: "center", paddingHorizontal: 40, paddingVertical: 20 },
