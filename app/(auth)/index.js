@@ -36,7 +36,6 @@ export default function App() {
       console.log(data);
       if (data.token) {
         setErrorMessage("");
-        // la suite au prochain épisode !
         authentification(data.token, data.id);
       }
     } catch (error) {
